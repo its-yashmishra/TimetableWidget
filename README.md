@@ -2,7 +2,7 @@
 
 A fast lecture timetable manager and schedule widget for **Android** and **Windows**, featuring AI-powered schedule importing, academic calendar overrides, custom dark themes, and real-time Firebase cloud sync.
 
-[![Get it on Microsoft Store](https://img.shields.io/badge/Windows-Microsoft%20Store-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NG0VZ95GPHK?cid=github_page)
+[![Get it on Microsoft Store](https://img.shields.io/badge/Windows-Microsoft%20Store-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9NG0VZ95GPHK?hl=en-us&gl=IN&ocid=pdpshare)
 [![Download Android APK](https://img.shields.io/badge/Android-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/its-yashmishra/TimetableWidget/releases/latest)
 
 ## Features
@@ -19,7 +19,7 @@ A fast lecture timetable manager and schedule widget for **Android** and **Windo
 
 ### Windows (Microsoft Store)
 
-1. Open the official [Timetable YM Microsoft Store page](https://apps.microsoft.com/detail/9NG0VZ95GPHK?cid=github_page).
+1. Open the official [Timetable YM Microsoft Store page](https://apps.microsoft.com/detail/9NG0VZ95GPHK?hl=en-us&gl=IN&ocid=pdpshare).
 2. Click **Get** / **Install** to download and receive automatic updates.
 3. Launch the app, sign in with Google to sync with your Android device (optional), and pin the floating widget to your desktop.
 
